@@ -1,0 +1,378 @@
+[
+  {
+    "name": "ToolSeekr",
+    "id": "toolseekr",
+    "domain": "toolseekr.com",
+    "badges": {
+      "default": "https://cdn.jsdelivr.net/gh/ToolSeekr/assets/featured-colored.svg",
+      "dark": "https://cdn.jsdelivr.net/gh/ToolSeekr/assets/featured-dark.svg",
+      "light": "https://cdn.jsdelivr.net/gh/ToolSeekr/assets/featured-light.svg"
+    }
+  },
+  {
+    "name": "Product Hunt",
+    "id": "producthunt",
+    "domain": "producthunt.com",
+    "badges": {
+      "default": "https://api.producthunt.com/widgets/embed-image/v1/follow.svg?&theme=light",
+      "dark": "https://api.producthunt.com/widgets/embed-image/v1/follow.svg?&theme=dark",
+      "light": "https://api.producthunt.com/widgets/embed-image/v1/follow.svg?&theme=neutral"
+    }
+  },
+  {
+    "name": "Fazier",
+    "id": "fazier",
+    "domain": "fazier.com",
+    "badges": {
+      "default": "https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light",
+      "dark": "https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=dark",
+      "light": "https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=neutral"
+    }
+  },
+  {
+    "name": "Startup Fame",
+    "id": "startupfame",
+    "domain": "startupfa.me",
+    "badges": {
+      "default": "https://startupfa.me/badges/featured/default.webp",
+      "dark": "https://startupfa.me/badges/featured/dark.webp",
+      "light": "https://startupfa.me/badges/featured/light.webp"
+    }
+  },
+  {
+    "name": "Turbo0",
+    "id": "turbo0",
+    "domain": "turbo0.com",
+    "badges": {
+      "default": "https://img.turbo0.com/badge-listed-light.svg",
+      "dark": "https://img.turbo0.com/badge-listed-dark.svg",
+      "light": "https://img.turbo0.com/badge-listed-light.svg"
+    }
+  },
+  {
+    "name": "Twelve Tools",
+    "id": "twelvetools",
+    "domain": "twelve.tools",
+    "badges": {
+      "default": "https://twelve.tools/badge0-white.svg",
+      "dark": "https://twelve.tools/badge0-dark.svg",
+      "light": "https://twelve.tools/badge0-light.svg"
+    }
+  },
+  {
+    "name": "Tiny Launch",
+    "id": "tinylaunch",
+    "domain": "tinylaunch.com",
+    "badges": {
+      "default": "https://tinylaunch.com/tinylaunch_badge_featured_on.svg"
+    }
+  },
+  {
+    "name": "Dang.ai",
+    "id": "dangai",
+    "domain": "dang.ai",
+    "badges": {
+      "default": "https://cdn.prod.website-files.com/63d8afd87da01fb58ea3fbcb/6487e2868c6c8f93b4828827_dang-badge.png"
+    }
+  },
+  {
+    "name": "Code Market",
+    "id": "codemarket",
+    "domain": "code.market",
+    "badges": {
+      "default": "https://code.market/assets/manage-product/featured-logo-bright.svg",
+      "dark": "https://code.market/assets/manage-product/featured-logo-dark.svg",
+      "light": "https://code.market/assets/manage-product/featured-logo-bright.svg"
+    }
+  },
+  {
+    "name": "SimilarLabs",
+    "id": "similarlabs",
+    "domain": "similarlabs.com",
+    "badges": {
+      "default": "https://similarlabs.com/similarlabs-embed-badge-light.svg",
+      "dark": "https://similarlabs.com/similarlabs-embed-badge-dark.svg",
+      "light": "https://similarlabs.com/similarlabs-embed-badge-light.svg"
+    }
+  },
+  {
+    "name": "MagicBox.tools",
+    "id": "magicbox",
+    "domain": "magicbox.tools",
+    "badges": {
+      "default": "https://magicbox.tools/badge.svg",
+      "dark": "https://magicbox.tools/badge-dark.svg",
+      "light": "https://magicbox.tools/badge.svg"
+    }
+  },
+  {
+    "name": "Neeed",
+    "id": "neeed",
+    "domain": "neeed.directory",
+    "badges": {
+      "default": "https://neeed.directory/badges/neeed-badge-light.svg",
+      "dark": "https://neeed.directory/badges/neeed-badge-dark.svg",
+      "light": "https://neeed.directory/badges/neeed-badge-light.svg"
+    }
+  },
+  {
+    "name": "Yo.directory",
+    "id": "yodirectory",
+    "domain": "yo.directory",
+    "badges": {
+      "default": "https://cdn.prod.website-files.com/65c1546fa73ea974db789e3d/65e1e171f89ebfa7bd0129ac_yodirectory-featured.png",
+      "dark": "https://cdn.prod.website-files.com/65c1546fa73ea974db789e3d/65e1e171f89ebfa7bd0129ac_yodirectory-featured.png",
+      "light": "https://cdn.prod.website-files.com/65c1546fa73ea974db789e3d/65e1e171f89ebfa7bd0129ac_yodirectory-featured.png"
+    }
+  },
+  {
+    "name": "Findly.tools",
+    "id": "findly",
+    "domain": "findly.tools",
+    "badges": {
+      "default": "https://findly.tools/badges/findly-tools-badge-light.svg",
+      "dark": "https://findly.tools/badges/findly-tools-badge-dark.svg",
+      "light": "https://findly.tools/badges/findly-tools-badge-light.svg"
+    }
+  },
+  {
+    "name": "Aura++",
+    "id": "auraplusplus",
+    "domain": "auraplusplus.com",
+    "badges": {
+      "default": "https://auraplusplus.com/images/badges/featured-on-light.svg",
+      "dark": "https://auraplusplus.com/images/badges/featured-on-dark.svg",
+      "light": "https://auraplusplus.com/images/badges/featured-on-light.svg"
+    }
+  },
+  {
+    "name": "SubmitMySaas",
+    "id": "submitmysaas",
+    "domain": "submitmysaas.com",
+    "badges": {
+      "default": "https://submitmysaas.com/featured-badge.png",
+      "dark": "https://submitmysaas.com/featured-badge.png",
+      "light": "https://submitmysaas.com/featured-badge.png"
+    }
+  },
+  {
+    "name": "JustSimple Tools",
+    "id": "justsimple",
+    "domain": "justsimple.tools",
+    "badges": {
+      "default": "https://www.justsimple.tools/badge.svg",
+      "dark": "https://www.justsimple.tools/badge.svg",
+      "light": "https://www.justsimple.tools/badge.svg"
+    }
+  },
+  {
+    "name": "StarterBest",
+    "id": "starterbest",
+    "domain": "starterbest.com",
+    "badges": {
+      "default": "https://starterbest.com/badages-awards.svg",
+      "dark": "https://starterbest.com/badages-awards.svg",
+      "light": "https://starterbest.com/badages-awards.svg"
+    }
+  },
+  {
+    "name": "Verified Tools",
+    "id": "verifiedtools",
+    "domain": "verifiedtools.info",
+    "badges": {
+      "default": "https://www.verifiedtools.info/badge.png",
+      "dark": "https://www.verifiedtools.info/badge.png",
+      "light": "https://www.verifiedtools.info/badge.png"
+    }
+  },
+  {
+    "name": "Open-Launch",
+    "id": "openlaunch",
+    "domain": "open-launch.com",
+    "badges": {
+      "default": "https://open-launch.com/images/badges/featured-light.svg",
+      "dark": "https://open-launch.com/images/badges/featured-dark.svg",
+      "light": "https://open-launch.com/images/badges/featured-light.svg"
+    }
+  },
+  {
+    "name": "Startups Lab",
+    "id": "startupslab",
+    "domain": "startupslab.site",
+    "badges": {
+      "default": "https://cdn.startupslab.site/site-images/logos/badges/badge-light.png",
+      "dark": "https://cdn.startupslab.site/site-images/logos/badges/badge-dark.png",
+      "light": "https://cdn.startupslab.site/site-images/logos/badges/badge-light.png"
+    }
+  },
+  {
+    "name": "Days Launch",
+    "id": "dayslaunch",
+    "domain": "dayslaunch.com",
+    "badges": {
+      "default": "https://dayslaunch.com/badages-awards.svg",
+      "dark": "https://dayslaunch.com/badages-awards.svg",
+      "light": "https://dayslaunch.com/badages-awards.svg"
+    }
+  },
+  {
+    "name": "The One Startup",
+    "id": "theonestartup",
+    "domain": "theonestartup.com",
+    "badges": {
+      "default": "https://theonestartup.com/badages-awards.svg",
+      "dark": "https://theonestartup.com/badages-awards.svg",
+      "light": "https://theonestartup.com/badages-awards.svg"
+    }
+  },
+  {
+    "name": "AI Finder",
+    "id": "aifinder",
+    "domain": "aifinder.site",
+    "badges": {
+      "default": "https://aifinder.site/light-badge.png",
+      "dark": "https://aifinder.site/dark-badge.png",
+      "light": "https://aifinder.site/light-badge.png"
+    }
+  },
+  {
+    "name": "Huzzler",
+    "id": "huzzler",
+    "domain": "huzzler.so",
+    "badges": {
+      "default": "https://huzzler.so/assets/images/embeddable-badges/reviewed.png",
+      "dark": "https://huzzler.so/assets/images/embeddable-badges/reviewed.png",
+      "light": "https://huzzler.so/assets/images/embeddable-badges/reviewed.png"
+    }
+  },
+  {
+    "name": "Launch Vault",
+    "id": "launchvault",
+    "domain": "launchvault.dev",
+    "badges": {
+      "default": "https://www.launchvault.dev/images/badges/launch-valut-badge.svg",
+      "dark": "https://www.launchvault.dev/images/badges/launch-valut-badge.svg",
+      "light": "https://www.launchvault.dev/images/badges/launch-valut-badge.svg"
+    }
+  },
+  {
+    "name": "SoProduct",
+    "id": "soproduct",
+    "domain": "soproduct.com",
+    "badges": {
+      "default": "https://soproduct.com/badages-awards.svg",
+      "dark": "https://soproduct.com/badages-awards.svg",
+      "light": "https://soproduct.com/badages-awards.svg"
+    }
+  },
+  {
+    "name": "LaunchIgniter",
+    "id": "launchigniter",
+    "domain": "launchigniter.com",
+    "badges": {
+      "default": "https://api.launchigniter.com/widgets/embed-image/featured.svg",
+      "dark": "https://api.launchigniter.com/widgets/embed-image/featured.svg",
+      "light": "https://api.launchigniter.com/widgets/embed-image/featured.svg"
+    }
+  },
+  {
+    "name": "Startup Fast",
+    "id": "startupfast",
+    "domain": "startupfa.st",
+    "badges": {
+      "default": "https://www.startupfa.st/badge-light.png",
+      "dark": "https://www.startupfa.st/badge-dark.png",
+      "light": "https://www.startupfa.st/badge-light.png"
+    }
+  },
+  {
+    "name": "Shipybara",
+    "id": "shipybara",
+    "domain": "shipybara.com",
+    "badges": {
+      "default": "https://shipybara.com/images/badges/shipybara-badge-light.svg",
+      "dark": "https://shipybara.com/images/badges/shipybara-badge-dark.svg",
+      "light": "https://shipybara.com/images/badges/shipybara-badge-light.svg"
+    }
+  },
+  {
+    "name": "ToolFame",
+    "id": "toolfame",
+    "domain": "toolfame.com",
+    "badges": {
+      "default": "https://toolfame.com/badge-light.svg",
+      "dark": "https://toolfame.com/badge-dark.svg",
+      "light": "https://toolfame.com/badge-light.svg"
+    }
+  },
+  {
+    "name": "SaaSFame",
+    "id": "saasfame",
+    "domain": "saasfame.com",
+    "badges": {
+      "default": "https://saasfame.com/badge-light.svg",
+      "dark": "https://saasfame.com/badge-dark.svg",
+      "light": "https://saasfame.com/badge-light.svg"
+    }
+  },
+  {
+    "name": "ToolFio",
+    "id": "toolfio",
+    "domain": "toolfio.com",
+    "badges": {
+      "default": "https://toolfio.com/toolfio-light-badge.png",
+      "dark": "https://toolfio.com/toolfio-dark-badge.png",
+      "light": "https://toolfio.com/toolfio-light-badge.png"
+    }
+  },
+  {
+    "name": "Idea Kiln",
+    "id": "ideakiln",
+    "domain": "ideakiln.com",
+    "badges": {
+      "default": "https://ideakiln.com/light.svg",
+      "dark": "https://ideakiln.com/dark.svg",
+      "light": "https://ideakiln.com/light.svg"
+    }
+  },
+  {
+    "name": "aTemplate",
+    "id": "atemplate",
+    "domain": "atemplate.com",
+    "badges": {
+      "default": "https://atemplate.com/badages-awards.svg",
+      "dark": "https://atemplate.com/badages-awards.svg",
+      "light": "https://atemplate.com/badages-awards.svg"
+    }
+  },
+  {
+    "name": "Best-AI.org",
+    "id": "bestai",
+    "domain": "best-ai.org",
+    "badges": {
+      "default": "https://best-ai.org/images/badge-best-ai-org.png",
+      "dark": "https://best-ai.org/images/badge-best-ai-org-dark.png",
+      "light": "https://best-ai.org/images/badge-best-ai-org.png"
+    }
+  },
+  {
+    "name": "Product Will",
+    "id": "productwill",
+    "domain": "productwill.com",
+    "badges": {
+      "default": "https://productwill.com/badages-awards.svg",
+      "dark": "https://productwill.com/badages-awards.svg",
+      "light": "https://productwill.com/badages-awards.svg"
+    }
+  },
+  {
+    "name": "Super Launch",
+    "id": "superlaunch",
+    "domain": "superlaun.ch",
+    "badges": {
+      "default": "https://www.superlaun.ch/badge.png",
+      "dark": "https://www.superlaun.ch/badge.png",
+      "light": "https://www.superlaun.ch/badge.png"
+    }
+  }
+]
